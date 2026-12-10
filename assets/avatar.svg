@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="梁恩赫的头像">
+  <defs>
+    <linearGradient id="avatar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8def"/>
+      <stop offset="1" stop-color="#2c5fa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#avatar-bg)"/>
+  <text x="100" y="104" text-anchor="middle" dominant-baseline="central" font-size="96" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#ffffff">梁</text>
+</svg>
